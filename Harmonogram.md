@@ -10,12 +10,24 @@
 - [x] Vytvorenie štruktúry diplomovej práce v Latex
 
 ### 3. stretnutie (27.3.)
-- [ ] Články o datasetoch
-- [ ] Čo je dobrý prípad použitia (usecase)
+- [x] Články o datasetoch
+- [x] Čo je dobrý prípad použitia (usecase)
+- [x] Plnenie podmienok predmetu
 
 ## Apríl
 ### 4. stretnutie (17.4.)
+- [x] Naštudovať články na prezentáciu
+- [x] Započať generovanie diagramov
+- [x] Naštudovať GitHub API
+- [x] Myšlienky do budúcna ukladať ako
 
 ## Máj
+### 5. stretnutie (2.5.)
+- [ ] Vytvorenie prezentácie
+- [ ] Dočítať články
+- [ ] Zistiť dostupné repozitáre z csv z GitHubu
+
+### 6. stretnutie (15.5.)
+
 
 ## Jún
