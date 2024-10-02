@@ -28,6 +28,10 @@
 - [x] Zistiť dostupné repozitáre z csv z GitHubu
 
 ### 6. stretnutie (15.5.)
+- [x] Pridať obrázky do prezentácie
+- [x] Pridať "Čo ďalej"
+- [x] Zameniť anglické slová za slovenské ekvivalenty
 
-
-## Jún
+## Október
+### 7. stretnutie (2.10.)
+- [ ] 
