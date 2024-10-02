@@ -23,9 +23,9 @@
 
 ## Máj
 ### 5. stretnutie (2.5.)
-- [ ] Vytvorenie prezentácie
-- [ ] Dočítať články
-- [ ] Zistiť dostupné repozitáre z csv z GitHubu
+- [x] Vytvorenie prezentácie
+- [x] Dočítať články
+- [x] Zistiť dostupné repozitáre z csv z GitHubu
 
 ### 6. stretnutie (15.5.)
 
