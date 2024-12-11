@@ -41,7 +41,7 @@
 
 ### 8. stretnutie (21.10.)
 - [x] Rozpísať jednotlivé kategórie AI + obrázok
-- [x] Tabuľka porovnania LLM´
+- [x] Tabuľka porovnania LLM
 - [x] Úprava textu z poznámok
 - [x] Nájsť čím je špecifický sekvenčný diagram v Eclipse na identifikáciu
 - [x] Podľa čoho určiť sekvenčný diagram v PlantUML
